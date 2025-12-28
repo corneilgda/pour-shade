@@ -1,0 +1,53 @@
+body {
+    background: linear-gradient(to bottom, #0f0c29, #302b63, #24243e);
+    color: white;
+    font-family: Georgia, serif;
+    margin: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+    padding: 30px;
+    text-align: center;
+}
+
+h1 {
+    color: #ff9aa2;
+}
+
+.subtitle {
+    font-style: italic;
+}
+
+h2 {
+    color: #ffd6a5;
+    margin-top: 40px;
+}
+
+p {
+    line-height: 1.8;
+}
+
+#countdown {
+    margin: 20px;
+    font-size: 1.3em;
+    color: #fbc4ab;
+}
+
+.big-love {
+    font-size: 1.6em;
+    font-weight: bold;
+    color: #ff9aa2;
+}
+
+.music iframe {
+    width: 0;
+    height: 0;
+    visibility: hidden;
+}
+
+.music-note {
+    font-size: 0.9em;
+    color: #ffd6a5;
+}
